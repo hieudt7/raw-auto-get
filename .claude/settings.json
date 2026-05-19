@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:manga-zip.com)",
+      "Bash(python3 -c \"import tkinter; import requests; import bs4; print\\('All OK'\\)\")",
+      "Bash(pip3 list *)",
+      "Bash(brew list *)",
+      "Bash(pip3 install *)",
+      "Bash(chmod +x /Users/hieudt/Documents/Work/Manga/raw-auto-get/run.sh)",
+      "Bash(python3 app.py)",
+      "Bash(curl -s http://127.0.0.1:5050/)",
+      "Bash(curl -s -X POST http://127.0.0.1:5050/start -H 'Content-Type: application/json' -d '{\"url\":\"https://manga-zip.com/raw/%E3%83%84%E3%83%AF%E3%83%A2%E3%83%8E%E3%82%AC%E3%82%BF%E3%83%AA-zip/\",\"label\":\"rapidgator\"}')",
+      "Bash(curl -s --max-time 15 -N http://127.0.0.1:5050/stream/441893329644193087206213365760)",
+      "Bash(pkill -f \"python3 app.py\")",
+      "Bash(curl -s -X POST http://127.0.0.1:5050/hosts -H 'Content-Type: application/json' -d '{\"url\":\"https://manga-zip.com/raw/%E3%83%84%E3%83%AF%E3%83%A2%E3%83%8E%E3%82%AC%E3%82%BF%E3%83%AA-zip/\"}')",
+      "Bash(python3 -m json.tool)"
+    ]
+  }
+}
